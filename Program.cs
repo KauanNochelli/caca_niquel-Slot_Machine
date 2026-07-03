@@ -1,68 +1,44 @@
-﻿
-Console.WriteLine("Bem-vindo ao Cassino Games!");
-Thread.Sleep(700);
-int[] numero = { 1, 2, 3, 4 };
-
-Random random = new Random();
-int num1 = numero[random.Next(numero.Length)];
-int num2 = numero[random.Next(numero.Length)];
-int num3 = numero[random.Next(numero.Length)];
+﻿Random random = new Random();
+int monsterlife = 10;
+int playerlife = 10;
+int attack = random.Next(1, 5);
 
 
-for (int i = 0; i < 8; i++)
-    {
-     num1 = numero[random.Next(numero.Length)];
-
-     Thread.Sleep(300);
-    
-        if(i < 9)
-        {
-            Console.Clear();
-        }
-
-    Console.Write(num1);
-
-    }
-
-
-for (int i = 0; i < 8; i++)
-    {
-     num2 = numero[random.Next(numero.Length)];
-
-     Thread.Sleep(300);
-    
-        if(i < 9)
-        {
-            Console.Clear();
-        }
-    Console.Write(num1 + " ");
-    Console.Write(num2);
-
-    }
-
-
-for (int i = 0; i < 8; i++)
-
-    {
-     num3 = numero[random.Next(numero.Length)];
-
-     Thread.Sleep(300);
-    
-        if(i < 9)
-        {
-            Console.Clear();
-        }
-    Console.Write(num1 + " ");
-    Console.Write(num2 + " ");
-    Console.Write(num3);
-   
-    }
-if (num1 == num2 && num2 == num3 || num2 == num1 + 1 && num3 == num2 + 1 || num3 == num2 + 1 && num2 == num1 + 1)
-    {
-    Console.WriteLine("\n\nParabéns! Você ganhou!");
-    }
-else
+do
 {
-    Console.WriteLine("\n\nPutz, oc perdeu!");
+        attack = random.Next(1, 5);
+        Console.WriteLine("Monster Life: " + monsterlife);
+        Console.WriteLine("Player Life: " + playerlife);
+        Console.WriteLine(" ");
 
-}
+        Thread.Sleep(3000);
+        Console.WriteLine("Doing a attack...");
+        Thread.Sleep(3000);
+        monsterlife -= attack;
+        Console.WriteLine("Monster Life: " + monsterlife);
+        Console.WriteLine(" ");
+        
+        if (monsterlife > 0)
+        {
+            attack = random.Next(1, 5);
+            Thread.Sleep(3000);
+        Console.WriteLine("Monster is attacking...");
+        Thread.Sleep(3000);
+        playerlife -= attack;
+        Console.WriteLine("Player Life: " + playerlife);
+        Thread.Sleep(3000);
+        Console.WriteLine(" ");
+        }
+        else if (monsterlife <= 0)
+        {
+            Console.WriteLine("Monster is dead!");
+            
+        }
+        else if (playerlife <= 0)
+        {
+            Console.WriteLine("Player is dead!");
+            
+        }
+
+    
+} while (monsterlife > 0 && playerlife > 0);
