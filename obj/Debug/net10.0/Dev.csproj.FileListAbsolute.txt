@@ -1,0 +1,14 @@
+C:\Dev\testecsharp\bin\Debug\net10.0\Dev.exe
+C:\Dev\testecsharp\bin\Debug\net10.0\Dev.deps.json
+C:\Dev\testecsharp\bin\Debug\net10.0\Dev.runtimeconfig.json
+C:\Dev\testecsharp\bin\Debug\net10.0\Dev.dll
+C:\Dev\testecsharp\bin\Debug\net10.0\Dev.pdb
+C:\Dev\testecsharp\obj\Debug\net10.0\Dev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\testecsharp\obj\Debug\net10.0\Dev.AssemblyInfoInputs.cache
+C:\Dev\testecsharp\obj\Debug\net10.0\Dev.AssemblyInfo.cs
+C:\Dev\testecsharp\obj\Debug\net10.0\Dev.csproj.CoreCompileInputs.cache
+C:\Dev\testecsharp\obj\Debug\net10.0\Dev.dll
+C:\Dev\testecsharp\obj\Debug\net10.0\refint\Dev.dll
+C:\Dev\testecsharp\obj\Debug\net10.0\Dev.pdb
+C:\Dev\testecsharp\obj\Debug\net10.0\Dev.genruntimeconfig.cache
+C:\Dev\testecsharp\obj\Debug\net10.0\ref\Dev.dll
